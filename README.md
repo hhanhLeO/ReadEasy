@@ -2,6 +2,8 @@
 
 A web app that helps English learners read documents (articles, posts, papers) in English.
 
+**Live demo:** [readeasy-nu.vercel.app](https://readeasy-nu.vercel.app)
+
 Core product loop:
 
 **Read &rarr; Look up meaning in context &rarr; Save to vocab &rarr; Review via spaced-repetition flashcards**
@@ -15,6 +17,7 @@ Core product loop:
 - **LLM**: OpenAI API for context-aware word translation and explanation
 - **URL content extraction**: Mozilla Readability (`@mozilla/readability` + `jsdom`)
 - **Auth**: custom email/password (JWT session cookie) + Google OAuth
+- **Hosting**: Vercel
 
 ## Screenshots
 
